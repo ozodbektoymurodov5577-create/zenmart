@@ -1,0 +1,508 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenmart - Product Details</title>
+
+    <link rel="stylesheet" href="../public/css/command.css">
+    <link rel="stylesheet" href="../public/css/selected.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="navbar_frame">
+        <div class="container">
+
+            <div class="navbar_top">
+                <a href="./all.html" class="logo">Zenmart.</a>
+
+                <div class="search_box">
+                    <select>
+                        <option>All Categories</option>
+                        <option>Computers</option>
+                        <option>Laptops</option>
+                    </select>
+                    <input type="text" placeholder="Search products...">
+                    <button>⌕</button>
+                </div>
+
+                <div class="header_icons">
+                    <a href="#">♡</a>
+                    <a href="#">♙</a>
+                    <a href="#">🛒</a>
+                </div>
+            </div>
+
+            <div class="navbar_bottom">
+                <a href="#">☰ Browse Categories</a>
+                <nav>
+                    <a href="./all.html">Home</a>
+                    <a href="./all.html">Shop</a>
+                    <a href="#">Orders</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                </nav>
+                <div class="header_offers">
+                    <a href="#">Deal of the Day</a>
+                    <a href="#">Hot Deals</a>
+                    <a href="#">Best Sellers</a>
+                    <a href="#">New Arrivals</a>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- CATEGORY NAVIGATION -->
+    <div class="category_navigation">
+        <div class="container">
+            <a href="#">All Electronics</a>
+            <a href="#">Smart TV</a>
+            <a href="#">Laptops</a>
+            <a href="#">Cell Phones</a>
+            <a href="#">Camera & Photo</a>
+            <a href="#">Portable Audio</a>
+            <a href="#">Computers</a>
+            <a href="#">iPad & Tablets</a>
+            <a href="#">PC Gaming</a>
+            <a href="#">Smart Home</a>
+            <a href="#">Headphones</a>
+        </div>
+    </div>
+
+    <main class="selected_page">
+
+        <div class="container">
+
+            <!-- BREADCRUMB -->
+            <div class="breadcrumb">
+                <a href="./all.html">Home</a>
+                <span>/</span>
+                <a href="#">Electronics</a>
+                <span>/</span>
+                <a href="#">Computers</a>
+                <span>/</span>
+                <span>Desktop Computers</span>
+            </div>
+
+            <!-- PRODUCT DETAILS -->
+            <section class="product_details">
+
+                <!-- LEFT: PRODUCT GALLERY -->
+                <div class="product_gallery">
+
+                    <div class="main_image_box">
+                        <img id="mainProductImage"
+                             src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=900"
+                             alt="MacBook Pro">
+
+                        <button class="zoom_button" type="button">⛶</button>
+                    </div>
+
+                    <p class="zoom_text">Roll over image to zoom in</p>
+
+                    <div class="thumbnail_gallery">
+                        <button class="thumbnail active" type="button">
+                            <img id="thumbnail1"
+                                 src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=200"
+                                 alt="Product view 1">
+                        </button>
+
+                        <button class="thumbnail" type="button">
+                            <img id="thumbnail2"
+                                 src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=200"
+                                 alt="Product view 2">
+                        </button>
+
+                        <button class="thumbnail" type="button">
+                            <img id="thumbnail3"
+                                 src="https://images.unsplash.com/photo-1511385348-a52b4a160dc2?w=200"
+                                 alt="Product view 3">
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT: PRODUCT INFORMATION -->
+                <div class="product_information">
+
+                    <div class="product_rating">
+                        <span id="productBrand">APPLE</span>
+                        <span class="stars">★★★★★</span>
+                        <span class="review_count">3,014 reviews</span>
+                    </div>
+
+                    <h1 id="productName">
+                        Apple MacBook Pro 16” (2021) - Space Grey
+                        (Apple M1 Pro Chip / 1TB SSD / 16GB RAM)
+                    </h1>
+
+                    <div class="product_price">
+                        <span id="productPrice">$3,399</span>
+                        <del id="productOldPrice">$4,199.00</del>
+                    </div>
+
+                    <div class="product_specs">
+                        <div><span>Brand</span><strong>Apple</strong></div>
+                        <div><span>Model Name</span><strong>MacBook Pro</strong></div>
+                        <div><span>Screen Size</span><strong>16.2 Inches</strong></div>
+                        <div><span>Color</span><strong>Space Gray</strong></div>
+                        <div><span>Hard Disk Size</span><strong>1 TB</strong></div>
+                        <div><span>CPU Model</span><strong>Apple M1</strong></div>
+                        <div><span>Ram Memory Installed Size</span><strong>16 GB</strong></div>
+                    </div>
+
+                    <!-- PURCHASE -->
+                    <div class="purchase_section">
+
+                        <div class="quantity_box">
+                            <button id="minusQuantity" type="button">−</button>
+                            <span id="quantity">1</span>
+                            <button id="plusQuantity" type="button">+</button>
+                        </div>
+
+                        <button class="add_cart_btn" type="button">
+                            Add to cart
+                        </button>
+
+                        <button class="buy_now_btn" type="button">
+                            Buy Now
+                        </button>
+
+                        <button class="wishlist_btn" type="button">♡</button>
+
+                    </div>
+
+                    <!-- PRODUCT META -->
+                    <div class="product_meta">
+                        <p><span>SKU:</span> SF1133569600-1</p>
+                        <p><span>Categories:</span> Apple Macbook, Laptop, Computer</p>
+                        <p><span>Tags:</span> apple, technologies, macbook</p>
+
+                        <div class="share_product">
+                            <span>Share</span>
+                            <a href="#">f</a>
+                            <a href="#">♥</a>
+                            <a href="#">◎</a>
+                            <a href="#">in</a>
+                        </div>
+                    </div>
+
+                    <!-- SHIPPING -->
+                    <div class="shipping_information">
+                        <p>♧ Free Shipping & Returns: On all orders over $200.00</p>
+                        <p>♙ Sold and shipped by TFN-STORE | TUFAN STORE LLC Fulfilled by Zenmart</p>
+                        <p>♧ Free 15-Day returns <a href="#">Details</a></p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- PRODUCT DESCRIPTION -->
+            <section class="product_description">
+
+                <div class="description_tabs">
+                    <button class="tab_button active">Description</button>
+                    <button class="tab_button">Details & Specs</button>
+                    <button class="tab_button">What's Included</button>
+                    <button class="tab_button">Vendor</button>
+                    <button class="tab_button">Return Policy</button>
+                    <button class="tab_button">Questions and Answers</button>
+                    <button class="tab_button">Customer Reviews</button>
+                </div>
+
+                <div class="description_content">
+
+                    <p>
+                        The first notebook of its kind, this Apple MacBook Pro is a beast.
+                        With the blazing-fast M1 Pro chip — the first Apple silicon designed
+                        for pros — you get groundbreaking performance and amazing battery life.
+                        Add to that a stunning Liquid Retina XDR display, the best camera
+                        and audio ever in a Mac notebook, and all the ports you need.
+                    </p>
+
+                    <h3>More Information</h3>
+
+                    <h4>Powerful performance</h4>
+
+                    <ul>
+                        <li>English-language MacBook Pro</li>
+                        <li>10-core Apple M1 Pro chip for a giant leap in CPU, GPU,
+                            and machine learning performance</li>
+                        <li>16GB of RAM so everything you do is fast and fluid</li>
+                        <li>16-core Neural Engine for advanced machine learning</li>
+                        <li>16-core GPU</li>
+                        <li>Ultrafast 1TB solid state drive (SSD) is blazing fast,
+                            so you can take all your photos and videos with you no matter.</li>
+                    </ul>
+
+                    <h4>Display and audio</h4>
+
+                    <ul>
+                        <li>16.2-inch liquid retina XDR display delivers a responsive
+                            and natural viewing experience</li>
+                        <li>3456 × 2234 native resolution with support for millions of colours</li>
+                        <li>ProMotion technology for adaptive refresh rates up to 120Hz</li>
+                        <li>Studio-quality three-mic array with high signal-to-noise ratio
+                            and directional beamforming</li>
+                        <li>High fidelity six speaker sound system with force-cancelling woofers</li>
+                    </ul>
+
+                </div>
+
+            </section>
+
+            <!-- RELATED PRODUCTS -->
+            <section class="related_products">
+
+                <div class="section_heading">
+                    <h2>Related products</h2>
+                    <div class="slider_arrows">
+                        <button type="button">←</button>
+                        <button type="button">→</button>
+                    </div>
+                </div>
+
+                <div class="related_product_grid">
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400" alt="">
+                        <span>SAMSUNG</span>
+                        <h4>Acer Aspire 5 15.6" Laptop - Silver</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$32.50</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400" alt="">
+                        <span>SONY</span>
+                        <h4>Acer Nitro 5 15.6" Gaming Laptop</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$32.50</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="">
+                        <span>SONY</span>
+                        <h4>Microsoft Surface Laptop Go 12.4"</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$399.00</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=400" alt="">
+                        <span>EASTPORT</span>
+                        <h4>Acer Aspire 5 15.6" Laptop</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$32.50</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400" alt="">
+                        <span>ROLEX</span>
+                        <h4>ASUS VivoBook 15 X515 15.6"</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$18.124</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400" alt="">
+                        <span>ROLEX</span>
+                        <h4>ASUS ROG Strix G15 Gaming Laptop</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$18.124</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- YOU MAY ALSO LIKE -->
+            <section class="related_products">
+
+                <div class="section_heading">
+                    <h2>You may also like...</h2>
+                    <div class="slider_arrows">
+                        <button type="button">←</button>
+                        <button type="button">→</button>
+                    </div>
+                </div>
+
+                <div class="related_product_grid">
+                    <!-- Same product cards -->
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400" alt="">
+                        <span>SAMSUNG</span>
+                        <h4>Acer Aspire 5 15.6" Laptop</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$32.50</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400" alt="">
+                        <span>SONY</span>
+                        <h4>Acer Nitro 5 Gaming Laptop</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$32.50</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="">
+                        <span>SONY</span>
+                        <h4>Microsoft Surface Laptop</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$399.00</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=400" alt="">
+                        <span>EASTPORT</span>
+                        <h4>Acer Aspire 5 Laptop</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$32.50</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400" alt="">
+                        <span>ROLEX</span>
+                        <h4>ASUS VivoBook 15</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$18.124</strong>
+                    </div>
+
+                    <div class="related_card">
+                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400" alt="">
+                        <span>ROLEX</span>
+                        <h4>ASUS ROG Strix G15</h4>
+                        <div class="stars">★★★★★</div>
+                        <strong>$18.124</strong>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer_frame">
+        <div class="container">
+
+            <div class="footer_content">
+
+                <div>
+                    <h4>Contact Us</h4>
+                    <p>Monday-Friday: 08am-9pm</p>
+                    <p>+1 (123) 456 7890</p>
+                    <p>Need help with your order?</p>
+                    <p>support@zenmart.com</p>
+                </div>
+
+                <div>
+                    <h4>Customer Support</h4>
+                    <p>Contact Us</p>
+                    <p>Help Centre</p>
+                    <p>Returns & Exchanges</p>
+                    <p>Best Buy Financing</p>
+                    <p>Best Buy Gift Card</p>
+                </div>
+
+                <div>
+                    <h4>Services</h4>
+                    <p>Geek Squad</p>
+                    <p>In-Home Advisor</p>
+                    <p>Trade-In Program</p>
+                    <p>Electronics Recycling</p>
+                    <p>Best Buy Health</p>
+                </div>
+
+                <div>
+                    <h4>Follow us</h4>
+                    <p>f　♥　◎　in</p>
+                    <h4>Mobile Apps</h4>
+                    <p>iOS App</p>
+                    <p>Android App</p>
+                </div>
+
+                <div>
+                    <h4>We accept</h4>
+                    <p>VISA　 ●　PayPal　 AMEX</p>
+                </div>
+
+            </div>
+
+            <div class="footer_bottom">
+                <p>© 2022 Zenmart. All Rights Reserved</p>
+                <p>Privacy　-　Terms　-　Sitemap</p>
+                <p>Currency: USD　　Language: English</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Load selected product from all.html
+        const savedProduct = JSON.parse(
+            localStorage.getItem("zenmartSelectedProduct") || "null"
+        );
+
+        if (savedProduct) {
+            document.getElementById("productName").textContent =
+                savedProduct.name || savedProduct.title || "Product Details";
+
+            document.getElementById("productPrice").textContent =
+                savedProduct.price || "$3,399";
+
+            document.getElementById("productBrand").textContent =
+                savedProduct.brand || "APPLE";
+
+            if (savedProduct.image) {
+                document.getElementById("mainProductImage").src =
+                    savedProduct.image;
+
+                document.getElementById("thumbnail1").src =
+                    savedProduct.image;
+            }
+        }
+
+        // Thumbnail image change
+        const thumbnails = document.querySelectorAll(".thumbnail");
+        const mainImage = document.getElementById("mainProductImage");
+
+        thumbnails.forEach((thumbnail) => {
+            thumbnail.addEventListener("click", () => {
+                mainImage.src = thumbnail.querySelector("img").src;
+
+                thumbnails.forEach(item => item.classList.remove("active"));
+                thumbnail.classList.add("active");
+            });
+        });
+
+        // Quantity
+        let quantity = 1;
+
+        document.getElementById("plusQuantity").onclick = () => {
+            quantity++;
+            document.getElementById("quantity").textContent = quantity;
+        };
+
+        document.getElementById("minusQuantity").onclick = () => {
+            if (quantity > 1) {
+                quantity--;
+                document.getElementById("quantity").textContent = quantity;
+            }
+        };
+
+        // Product image zoom
+        mainImage.addEventListener("click", () => {
+            mainImage.classList.toggle("zoomed");
+        });
+    </script>
+
+</body>
+</html>
