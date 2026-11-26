@@ -21,7 +21,7 @@
       flex-direction: row;
      }
      .container .category_top span{
-      font-family: Jost;
+      font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 28px;
@@ -33,7 +33,7 @@
       }
  .container .category_top a{
        margin-left: 30px;
-      font-family: Jost;
+      font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 15px;
@@ -94,7 +94,7 @@
         background: #0053f6;
         box-shadow: opx 5px 20px rgba(0, 83 246, 0,1);
         border-radius: 6px;
-         font-family: Jost;
+         font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 15px;
@@ -113,7 +113,7 @@
         box-sizing: border-box;
        }
         .container .product_content_box .product_title{
-         font-family: Jost;
+         font-family: var(--font);
         font-style: normal;
         font-weight: 400;
         font-size: 13px;
@@ -126,7 +126,7 @@
         margin-top: 7px;
         height: 56px;
         overflow: hidden;
-         font-family: Jost;
+         font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 16px;
@@ -146,7 +146,7 @@
        }
         .container .review_box span{
        margin-left: 10px;
-       font-family: Jost;
+       font-family: var(--font);
         font-style: normal;
         font-weight: 400;
         font-size: 14px;
@@ -163,7 +163,7 @@
         align-items: center;
        }
         .container .price_box strong{
-        font-family: Jost;
+        font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 18px;
@@ -173,7 +173,7 @@
        }
         .container .price_box span{
         margin-left: 10px;
-        font-family: Jost;
+        font-family: var(--font);
         font-style: normal;
         font-weight: 400;
         font-size: 14px;
@@ -231,7 +231,7 @@ border-radius: 5px;
         background: #f5c34b;
         border-radius: 6px;
         
-        font-family: Jost;
+        font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 13px;
@@ -243,7 +243,7 @@ border-radius: 5px;
          margin-top: 10px;
          width: 428px;
 
-          font-family: Jost;
+          font-family: var(--font);
         font-style: normal;
         font-weight: 400;
         font-size: 60px;
@@ -252,7 +252,7 @@ border-radius: 5px;
        }
         .header_frame .header_content p{
          margin-top: 10px;
-         font-family: Jost;
+         font-family: var(--font);
         font-style: normal;
         font-weight: 400;
         font-size: 16px;
@@ -271,7 +271,7 @@ border-radius: 5px;
          background: #ffff;
          border-radius: 6px;
 
-         font-family: Jost;
+         font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 15px;
@@ -313,7 +313,7 @@ border-radius: 5px;
             justify-content: center;
           }
            .header_frame .box_left span{
-            font-family: Jost;
+            font-family: var(--font);
         font-style: normal;
         font-weight: 400;
         font-size: 15px;
@@ -324,7 +324,7 @@ border-radius: 5px;
 
            .header_frame .box_left p{
             margin: 10px 0;
-             font-family: Jost;
+             font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 26px;
@@ -334,7 +334,7 @@ border-radius: 5px;
 
           }
            .header_frame .box_left a{
-            font-family: Jost;
+            font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 15px;
@@ -404,7 +404,7 @@ border-radius: 5px;
       border-radius: 150px;
      }
       .shop_category_frame .category_box span{
-      font-family: Jost;
+      font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 16px;
@@ -512,7 +512,7 @@ border-radius: 5px;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-family: Jost;
+          font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 18px;
@@ -562,7 +562,7 @@ border-radius: 5px;
           flex-direction: column;
         }
          .spec_product_frame .big_product_content span{
-           font-family: Jost;
+           font-family: var(--font);
         font-style: normal;
         font-weight: 400;
         font-size: 15px;
@@ -572,7 +572,7 @@ border-radius: 5px;
         }
          .spec_product_frame .big_product_content p{
           margin: 7px 0;
-           font-family: Jost;
+           font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 26px;
@@ -581,7 +581,7 @@ border-radius: 5px;
       
         }
          .spec_product_frame .big_product_content a {
-            font-family: Jost;
+            font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 15px;
@@ -626,7 +626,7 @@ border-radius: 5px;
           flex-direction: column;
         }
          .spec_product_frame .small_product_content strong{
-          font-family: Jost;
+          font-family: var(--font);
         font-style: normal;
         font-weight: 500;
         font-size: 16px;
@@ -635,7 +635,7 @@ border-radius: 5px;
 
         }
        .spec_product_frame .small_product_content span{
-        font-family: Jost;
+        font-family:var(--font);
         font-style: normal;
         font-weight: 400;
         font-size: 13px;
@@ -718,7 +718,7 @@ border-radius: 5px;
         justify-content: center;
        }
          .event_content_box .event_title{
-          font-family: Jost;
+          font-family: var(--font);
           text-transform: capitalize;
         font-style: normal;
         font-weight: 500;
@@ -739,7 +739,7 @@ border-radius: 5px;
           flex-direction: column;
         }
          .timer_box span{
-           font-family: Jost;
+           font-family: var(--font);
            font-style: normal;
         font-weight: 500;
         font-size: 16px;
@@ -749,7 +749,7 @@ border-radius: 5px;
         }
 
          .timer_box strong {
-           font-family: Jost;
+           font-family: var(--font);
            font-style: normal;
         font-weight: 500;
         font-size: 28px;
@@ -767,7 +767,7 @@ border-radius: 5px;
           background: #ffffff;
           border: 1px solid #ffffff;
           border-radius: 6px;
-          font-family: Jost;
+          font-family: var(--font);
            font-style: normal;
         font-weight: 500;
         font-size: 15px;
